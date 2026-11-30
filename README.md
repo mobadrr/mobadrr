@@ -31,6 +31,6 @@ Very Good with Honors
 
 ## 📫 Connect With Me
 
-- [LinkedIn](www.linkedin.com/in/mobadrr)
+- [LinkedIn](https://www.linkedin.com/in/mobadrr/)
 - [GitHub](https://github.com/mobadrr)
 - Email: mo178560@gmail.com
