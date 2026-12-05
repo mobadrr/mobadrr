@@ -1,6 +1,6 @@
 # Hi, I'm Mohamed Badr 👋
 
-### Full Stack Developer | JavaScript | Node.js | Express.js | MongoDB
+### Full Stack Developer | JavaScript | Node.js | TypeScript | Express.js | MongoDB
 
 I'm a Computer & Information graduate passionate about building web applications and scalable backend systems.
 
