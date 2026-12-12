@@ -8,7 +8,7 @@ I specialize in JavaScript and the Node.js ecosystem, with a focus on RESTful AP
 
 ## 🛠️ Technical Skills
 
-- **Languages:** JavaScript (ES6+), HTML5, CSS3
+- **Languages:** JavaScript (ES6+), HTML5, CSS3 , TypeScript
 - **Backend:** Node.js, Express.js, RESTful APIs, MVC Architecture
 - **Database:** MongoDB, Mongoose
 - **Frontend:** Pug, Sass, Vanilla JavaScript
